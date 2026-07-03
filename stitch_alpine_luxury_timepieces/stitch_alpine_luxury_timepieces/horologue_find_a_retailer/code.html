@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Find a Retailer - HOROLOGUE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@300;400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface": "#131313",
+                      "surface-container-highest": "#353534",
+                      "on-tertiary-fixed-variant": "#474746",
+                      "tertiary-fixed-dim": "#c8c6c5",
+                      "inverse-on-surface": "#313030",
+                      "surface-container-lowest": "#0e0e0e",
+                      "outline": "#8e9192",
+                      "surface-tint": "#c6c6c7",
+                      "primary-fixed": "#e2e2e2",
+                      "background": "#131313",
+                      "on-error-container": "#ffdad6",
+                      "on-primary": "#2f3131",
+                      "primary": "#ffffff",
+                      "tertiary-container": "#e5e2e1",
+                      "secondary-container": "#47494d",
+                      "error": "#ffb4ab",
+                      "surface-container": "#201f1f",
+                      "error-container": "#93000a",
+                      "surface-container-high": "#2a2a2a",
+                      "on-secondary-fixed-variant": "#45474a",
+                      "secondary-fixed-dim": "#c5c6ca",
+                      "tertiary-fixed": "#e5e2e1",
+                      "inverse-surface": "#e5e2e1",
+                      "primary-fixed-dim": "#c6c6c7",
+                      "secondary-fixed": "#e2e2e6",
+                      "on-primary-fixed-variant": "#454747",
+                      "on-tertiary-fixed": "#1c1b1b",
+                      "on-surface-variant": "#c4c7c8",
+                      "on-secondary-container": "#b7b8bc",
+                      "inverse-primary": "#5d5f5f",
+                      "on-surface": "#e5e2e1",
+                      "surface-container-low": "#1c1b1b",
+                      "surface-variant": "#353534",
+                      "on-primary-fixed": "#1a1c1c",
+                      "on-primary-container": "#636565",
+                      "tertiary": "#ffffff",
+                      "on-tertiary": "#313030",
+                      "primary-container": "#e2e2e2",
+                      "outline-variant": "#444748",
+                      "on-background": "#e5e2e1",
+                      "on-secondary": "#2e3034",
+                      "secondary": "#c5c6ca",
+                      "surface-bright": "#3a3939",
+                      "on-error": "#690005",
+                      "surface-dim": "#131313",
+                      "on-tertiary-container": "#656464",
+                      "on-secondary-fixed": "#1a1c1f"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-mobile": "20px",
+                      "max-width": "1440px",
+                      "unit": "4px",
+                      "margin-desktop": "80px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "label-caps": [
+                              "Inter"
+                      ],
+                      "mono-metric": [
+                              "Inter"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ],
+                      "headline-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ]
+              },
+              "fontSize": {
+                      "label-caps": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.15em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "mono-metric": [
+                              "14px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "body-md": [
+                              "15px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "300"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "300"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+        }
+        /* Custom scrollbar for boutique list */
+        .boutique-list-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .boutique-list-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .boutique-list-scroll::-webkit-scrollbar-thumb {
+            background-color: theme('colors.outline-variant');
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col pt-28">
+<!-- TopNavBar -->
+<nav class="bg-background/90 dark:bg-background/90 backdrop-blur-md fixed top-0 w-full z-50 flex justify-between items-center px-margin-desktop py-6 border-b border-outline-variant/30 flat no shadows">
+<div class="flex gap-8 items-center hidden md:flex">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Collections</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-label-caps text-label-caps" href="#">Craftsmanship</a>
+<a class="text-primary border-b-2 border-primary pb-1 font-label-caps text-label-caps" href="#">Retailers</a>
+</div>
+<div class="font-headline-md text-headline-md tracking-widest text-primary flex-1 text-center md:text-left md:flex-none">
+            HOROLOGUE
+        </div>
+<div class="flex gap-6 items-center">
+<button class="hover:text-primary transition-all duration-300 text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+</button>
+<button class="hover:text-primary transition-all duration-300 text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_bag</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col md:flex-row w-full max-w-[1440px] mx-auto">
+<!-- Sidebar: Search & List -->
+<aside class="w-full md:w-[400px] lg:w-[480px] flex flex-col border-r border-outline-variant/30 min-h-[calc(100vh-112px)]">
+<!-- Header & Search -->
+<div class="p-margin-mobile md:p-12 border-b border-outline-variant/30">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8">Boutiques</h1>
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-3 font-label-caps text-label-caps text-on-surface placeholder:text-outline transition-colors pb-4" placeholder="CITY OR COUNTRY" type="text"/>
+<span class="material-symbols-outlined absolute right-0 top-3 text-outline-variant">my_location</span>
+</div>
+</div>
+<!-- Boutique List -->
+<div class="flex-grow overflow-y-auto boutique-list-scroll">
+<!-- Item 1 (Active) -->
+<div class="p-margin-mobile md:px-12 md:py-8 border-b border-outline-variant/30 bg-surface-container-high transition-colors cursor-pointer border-l-2 border-l-primary">
+<div class="flex justify-between items-start mb-4">
+<h2 class="font-headline-md text-headline-md text-primary">Geneva Flagship</h2>
+<span class="font-label-caps text-label-caps text-on-surface-variant mt-2 border border-outline-variant px-2 py-1">OPEN</span>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-1 mb-6">
+<p>Rue du Rhône 31</p>
+<p>1204 Genève, Switzerland</p>
+<p class="pt-2">+41 22 310 12 34</p>
+</div>
+<div class="flex gap-4">
+<button class="font-label-caps text-label-caps text-primary border border-primary px-6 py-3 hover:bg-primary hover:text-background transition-colors flex-1 text-center">BOOK APPOINTMENT</button>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="p-margin-mobile md:px-12 md:py-8 border-b border-outline-variant/30 hover:bg-surface-container-high/50 transition-colors cursor-pointer border-l-2 border-l-transparent">
+<div class="flex justify-between items-start mb-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">Paris Vendôme</h2>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-1">
+<p>15 Place Vendôme</p>
+<p>75001 Paris, France</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="p-margin-mobile md:px-12 md:py-8 border-b border-outline-variant/30 hover:bg-surface-container-high/50 transition-colors cursor-pointer border-l-2 border-l-transparent">
+<div class="flex justify-between items-start mb-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">London Bond St</h2>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-1">
+<p>45 New Bond Street</p>
+<p>London W1S 2SP, UK</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="p-margin-mobile md:px-12 md:py-8 border-b border-outline-variant/30 hover:bg-surface-container-high/50 transition-colors cursor-pointer border-l-2 border-l-transparent">
+<div class="flex justify-between items-start mb-4">
+<h2 class="font-headline-md text-headline-md text-on-surface">Tokyo Ginza</h2>
+</div>
+<div class="font-body-md text-body-md text-on-surface-variant space-y-1">
+<p>6-7-8 Ginza, Chuo-ku</p>
+<p>Tokyo 104-0061, Japan</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Map Area -->
+<section class="flex-grow relative min-h-[500px] md:min-h-0 bg-surface-container-lowest">
+<!-- Stylized Map Placeholder -->
+<img class="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-screen" data-alt="A minimalist, highly stylized digital map of Geneva, Switzerland, designed in a dark mode aesthetic. The map features deep charcoal blacks and subtle cool silver tones for roads and water bodies, lacking traditional labels to maintain a clean, high-end luxury feel. The style is reminiscent of precise mechanical blueprints, aligning with a sophisticated horology brand identity. A single, elegant glowing white dot marks a location." data-location="Geneva, Switzerland" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAZ7HCNWp2TGGZedqkgeV_zIv7Uebls5vpSwjRoKzNYleCLcOfYxKo3_rd0KPaUkGP1vjaOyu8b-RwHGjO1kkHVrfz1BXkMjdNTMmqehe4qOnQQXAW2-9Q6v-St2LZ6v0CqmrfRnEWGGZK_IdxTmVQCFYNE2HhQ_XwkzO9uz5j3JMg1-3rFV5cbUq_CttNMAicayYQPyKnrFqZkMcJI9kTlSxK1fM8GtVptT4-DrKdseI9c_WmXbnTWQlQrjvsreQ5zB2Bq7kCNdI"/>
+<!-- Map Overlay UI -->
+<div class="absolute inset-0 pointer-events-none p-margin-mobile md:p-margin-desktop flex flex-col justify-end">
+<div class="pointer-events-auto self-end flex flex-col gap-4">
+<button class="w-12 h-12 bg-surface-container border border-outline-variant flex items-center justify-center text-on-surface hover:bg-primary hover:text-background transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+<button class="w-12 h-12 bg-surface-container border border-outline-variant flex items-center justify-center text-on-surface hover:bg-primary hover:text-background transition-colors">
+<span class="material-symbols-outlined">remove</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-20 px-margin-desktop flex flex-col md:flex-row justify-between items-start space-y-12 md:space-y-0 border-t border-outline-variant/20 flat no shadows mt-auto">
+<div class="font-headline-md text-headline-md text-primary">
+            HOROLOGUE
+        </div>
+<div class="flex flex-col md:flex-row gap-8 md:gap-16">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Newsletter</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Store Locator</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Press</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Service</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Legal</a>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface-variant">
+            © 2024 HOROLOGUE MANUFACTURE. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+</body></html>

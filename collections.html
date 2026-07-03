@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>HOROLOGUE - Collections</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@300;400&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#131313",
+                        "surface-container-highest": "#353534",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-lowest": "#0e0e0e",
+                        "outline": "#8e9192",
+                        "surface-tint": "#c6c6c7",
+                        "primary-fixed": "#e2e2e2",
+                        "background": "#131313",
+                        "on-error-container": "#ffdad6",
+                        "on-primary": "#2f3131",
+                        "primary": "#ffffff",
+                        "tertiary-container": "#e5e2e1",
+                        "secondary-container": "#47494d",
+                        "error": "#ffb4ab",
+                        "surface-container": "#201f1f",
+                        "error-container": "#93000a",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-fixed-variant": "#45474a",
+                        "secondary-fixed-dim": "#c5c6ca",
+                        "tertiary-fixed": "#e5e2e1",
+                        "inverse-surface": "#e5e2e1",
+                        "primary-fixed-dim": "#c6c6c7",
+                        "secondary-fixed": "#e2e2e6",
+                        "on-primary-fixed-variant": "#454747",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-surface-variant": "#c4c7c8",
+                        "on-secondary-container": "#b7b8bc",
+                        "inverse-primary": "#5d5f5f",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-variant": "#353534",
+                        "on-primary-fixed": "#1a1c1c",
+                        "on-primary-container": "#636565",
+                        "tertiary": "#ffffff",
+                        "on-tertiary": "#313030",
+                        "primary-container": "#e2e2e2",
+                        "outline-variant": "#444748",
+                        "on-background": "#e5e2e1",
+                        "on-secondary": "#2e3034",
+                        "secondary": "#c5c6ca",
+                        "surface-bright": "#3a3939",
+                        "on-error": "#690005",
+                        "surface-dim": "#131313",
+                        "on-tertiary-container": "#656464",
+                        "on-secondary-fixed": "#1a1c1f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "max-width": "1440px",
+                        "unit": "4px",
+                        "margin-desktop": "80px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "mono-metric": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.15em", "fontWeight": "600" }],
+                        "mono-metric": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-md": ["15px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "300" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "300" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body { background-color: #131313; color: #e5e2e1; }
+        .divider-thin { border-bottom: 0.5px solid #A8A9AD; opacity: 0.3; }
+        .ghost-border { border: 1px solid rgba(255, 255, 255, 0.15); }
+        .glass-nav {
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col pt-[104px]">
+
+<!-- Glassmorphism Top Navigation -->
+<nav class="glass-nav fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 transition-all duration-300">
+    <div class="flex items-center gap-8 hidden md:flex">
+        <a class="font-label-caps text-label-caps text-primary border-b-2 border-primary pb-1" href="collections.html">Collections</a>
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="craftsmanship.html">Craftsmanship</a>
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="retailers.html">Retailers</a>
+    </div>
+    <div class="font-headline-md text-headline-md tracking-widest text-primary flex-1 text-center md:text-left md:flex-none">
+        <a href="index.html" class="hover:opacity-80 transition-opacity">HOROLOGUE</a>
+    </div>
+    <div class="flex items-center gap-6 text-primary dark:text-primary">
+        <button aria-label="Search" class="hover:text-primary transition-all duration-300 opacity-70 hover:opacity-100">
+            <span class="material-symbols-outlined" data-icon="search">search</span>
+        </button>
+        <button aria-label="Shopping Bag" class="hover:text-primary transition-all duration-300 opacity-70 hover:opacity-100">
+            <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+        </button>
+        <button aria-label="Menu" id="mobile-menu-btn" class="md:hidden hover:text-primary transition-all duration-300 opacity-70 hover:opacity-100">
+            <span class="material-symbols-outlined" data-icon="menu">menu</span>
+        </button>
+    </div>
+</nav>
+
+<!-- Mobile Navigation Drawer Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-40 bg-background/95 backdrop-blur-lg flex flex-col justify-center items-center gap-8 transition-opacity duration-300 pointer-events-none opacity-0">
+    <button id="close-menu-btn" class="absolute top-6 right-6 text-primary hover:text-outline transition-colors">
+        <span class="material-symbols-outlined text-3xl">close</span>
+    </button>
+    <a class="font-label-caps text-2xl tracking-widest text-on-surface hover:text-primary transition-colors" href="collections.html">Collections</a>
+    <a class="font-label-caps text-2xl tracking-widest text-on-surface hover:text-primary transition-colors" href="craftsmanship.html">Craftsmanship</a>
+    <a class="font-label-caps text-2xl tracking-widest text-on-surface hover:text-primary transition-colors" href="retailers.html">Retailers</a>
+</div>
+
+<!-- Main Content -->
+<main class="flex-grow flex flex-col w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop pb-32">
+    <!-- Page Header & Filters -->
+    <section class="mt-24 mb-16 md:mb-32 flex flex-col md:flex-row justify-between items-end">
+        <div class="w-full md:w-1/2 mb-8 md:mb-0">
+            <h1 class="font-headline-lg-mobile md:font-headline-lg text-primary mb-6">Masterpieces of Time</h1>
+            <p class="font-body-md text-body-md text-on-surface-variant max-w-md">Discover our curated collection of mechanical marvels. Each piece is a testament to rigorous Swiss horology and uncompromising precision.</p>
+        </div>
+        <div class="w-full md:w-auto flex space-x-4 overflow-x-auto pb-2 md:pb-0 scrollbar-hide">
+            <button class="px-6 py-2 border border-primary text-primary font-label-caps text-label-caps rounded-full whitespace-nowrap hover:bg-primary hover:text-surface transition-colors duration-300">ALL</button>
+            <button class="px-6 py-2 border border-outline-variant/50 text-on-surface-variant font-label-caps text-label-caps rounded-full whitespace-nowrap hover:border-primary hover:text-primary transition-colors duration-300">AUTOMATIC</button>
+            <button class="px-6 py-2 border border-outline-variant/50 text-on-surface-variant font-label-caps text-label-caps rounded-full whitespace-nowrap hover:border-primary hover:text-primary transition-colors duration-300">SKELETON</button>
+            <button class="px-6 py-2 border border-outline-variant/50 text-on-surface-variant font-label-caps text-label-caps rounded-full whitespace-nowrap hover:border-primary hover:text-primary transition-colors duration-300">LIMITED EDITION</button>
+        </div>
+    </section>
+
+    <!-- Collection Grid -->
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-gutter gap-y-24">
+        <!-- Item 1 -->
+        <article class="group flex flex-col">
+            <div class="relative w-full aspect-[4/5] bg-surface-container-high overflow-hidden mb-6 ghost-border">
+                <img alt="Watch Model 1" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH3yFFHob_8GcajQwiCDjYk-L_LaqgEm3uVEdSCfHOEah1YD6KifxmdqsqPA-PaDPcCseXZODLrz2_1eo_auF-JaddzbPBINZjIb73b8oAMyXm8JC_-lx0bH4h4caO9yzjKPEJoZ_J_i-JBrea4b1TTGc4UVCs7cmT3Xt6ZiWF2k4ts8AFMGUqF2HybCBFuAcu5FkiXNaq4tb1UUg-trk5XQnIEWoH5fl4FuNPNRqby-MXVEyiTQbeZXtpnVRMLjglgX08qfH37sA"/>
+                <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            </div>
+            <div class="flex flex-col">
+                <h2 class="font-headline-md text-headline-md text-primary mb-2">Chronometre No. 1</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-2">A masterclass in restraint, featuring a hand-finished caliber and an ultra-thin platinum case.</p>
+                <div class="flex items-center space-x-4 mb-4">
+                    <span class="px-3 py-1 border border-outline-variant/50 text-on-surface-variant font-mono-metric text-mono-metric rounded-sm">40MM</span>
+                    <span class="px-3 py-1 border border-outline-variant/50 text-on-surface-variant font-mono-metric text-mono-metric rounded-sm">72H POWER</span>
+                </div>
+                <a class="font-label-caps text-label-caps text-primary underline hover:text-outline transition-colors duration-300 inline-block w-fit mt-auto" href="#">DISCOVER</a>
+            </div>
+        </article>
+        <!-- Item 2 -->
+        <article class="group flex flex-col">
+            <div class="relative w-full aspect-[4/5] bg-surface-container-high overflow-hidden mb-6 ghost-border">
+                <img alt="Watch Model 2" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSGiGq6IG9q2YRI61eQMnHxlTdE8Dc7BLEIjCb-1YzMSMfV9EPRjOEc_4H5m1Op9qsA_hwidHAErcNl9PzbFhV2j3xRDY4nM8iiOeb4C7rvQaQ-V7xy34V3ml9GJF9LAGPh19b7dljeWPa2kgMBSTaiM88KIC9SuHkz6K-jOip2QJWrNcOsDy55V9mlPhxESTMgmIfRp2LK7anUVLDhrdWr1BgAkavu-3smdIJEKXnLjNRc6SShSYBbwoUynQj_vh3FD9d_P6n46g"/>
+            </div>
+            <div class="flex flex-col">
+                <h2 class="font-headline-md text-headline-md text-primary mb-2">Tourbillon Squelette</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-2">Exposing the beating heart of horology with a fully skeletonized architectural movement.</p>
+                <div class="flex items-center space-x-4 mb-4">
+                    <span class="px-3 py-1 border border-outline-variant/50 text-on-surface-variant font-mono-metric text-mono-metric rounded-sm">42MM</span>
+                    <span class="px-3 py-1 border border-outline-variant/50 text-on-surface-variant font-mono-metric text-mono-metric rounded-sm">MANUAL</span>
+                </div>
+                <a class="font-label-caps text-label-caps text-primary underline hover:text-outline transition-colors duration-300 inline-block w-fit mt-auto" href="#">DISCOVER</a>
+            </div>
+        </article>
+        <!-- Item 3 -->
+        <article class="group flex flex-col">
+            <div class="relative w-full aspect-[4/5] bg-surface-container-high overflow-hidden mb-6 ghost-border">
+                <img alt="Watch Model 3" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSMDl_tY416DoOQIgD6IRhMrV6W-nXWrRy4xezxaYtgPC3XopHTO9InsjEti8HUs2kUBQjT7BEmkTvQj0FOO47MJfFkSwNYW1MMFqsPjbFqAMijzMgwGA2oSPNmnlYM-u_U0YCNg7MXfXEsFFPhizXZ8MCdl9LqoEfPQcNsqHfDv18m4yDHi0fIDIch4OEKkl5iBZ-Jf8UwStE7viPcARGw7Aoywoij2UyvRRgCCogUNddeaM1apNEjQR57cViE6ue_2RzzMHLb7Y"/>
+            </div>
+            <div class="flex flex-col">
+                <h2 class="font-headline-md text-headline-md text-primary mb-2">Abyss Explorer</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-4 line-clamp-2">Engineered for extreme depths, combining robust titanium construction with unimpeachable accuracy.</p>
+                <div class="flex items-center space-x-4 mb-4">
+                    <span class="px-3 py-1 border border-outline-variant/50 text-on-surface-variant font-mono-metric text-mono-metric rounded-sm">44MM</span>
+                    <span class="px-3 py-1 border border-outline-variant/50 text-on-surface-variant font-mono-metric text-mono-metric rounded-sm">300M WR</span>
+                </div>
+                <a class="font-label-caps text-label-caps text-primary underline hover:text-outline transition-colors duration-300 inline-block w-fit mt-auto" href="#">DISCOVER</a>
+            </div>
+        </article>
+    </section>
+    <!-- Load More -->
+    <div class="w-full flex justify-center mt-32">
+        <button class="px-12 py-4 border border-primary text-primary font-label-caps text-label-caps hover:bg-primary hover:text-surface transition-all duration-300">LOAD MORE</button>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="w-full py-20 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-start space-y-12 md:space-y-0 bg-surface-container-lowest dark:bg-surface-container-lowest border-t border-outline-variant/20">
+    <div class="flex flex-col space-y-6">
+        <span class="font-headline-md text-headline-md text-primary">HOROLOGUE</span>
+        <span class="font-label-caps text-label-caps text-on-surface-variant">© 2024 HOROLOGUE MANUFACTURE. ALL RIGHTS RESERVED.</span>
+    </div>
+    <div class="flex flex-col md:flex-row md:space-x-12 space-y-6 md:space-y-0">
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Newsletter</a>
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="retailers.html">Store Locator</a>
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Press</a>
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="craftsmanship.html">Service</a>
+        <a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Legal</a>
+    </div>
+</footer>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Mobile Navigation drawer logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeMenuBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('pointer-events-none', 'opacity-0');
+            mobileMenu.classList.add('opacity-100');
+            document.body.style.overflow = 'hidden';
+        });
+
+        const closeMobileMenu = () => {
+            mobileMenu.classList.add('pointer-events-none', 'opacity-0');
+            mobileMenu.classList.remove('opacity-100');
+            document.body.style.overflow = '';
+        };
+
+        closeMenuBtn.addEventListener('click', closeMobileMenu);
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target.tagName === 'A') {
+                closeMobileMenu();
+            }
+        });
+    });
+</script>
+</body>
+</html>

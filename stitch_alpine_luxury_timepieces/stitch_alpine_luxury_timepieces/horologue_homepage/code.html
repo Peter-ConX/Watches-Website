@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HOROLOGUE - Precision in Every Second</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@300;400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#131313",
+                        "surface-container-highest": "#353534",
+                        "on-tertiary-fixed-variant": "#474746",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-lowest": "#0e0e0e",
+                        "outline": "#8e9192",
+                        "surface-tint": "#c6c6c7",
+                        "primary-fixed": "#e2e2e2",
+                        "background": "#131313",
+                        "on-error-container": "#ffdad6",
+                        "on-primary": "#2f3131",
+                        "primary": "#ffffff",
+                        "tertiary-container": "#e5e2e1",
+                        "secondary-container": "#47494d",
+                        "error": "#ffb4ab",
+                        "surface-container": "#201f1f",
+                        "error-container": "#93000a",
+                        "surface-container-high": "#2a2a2a",
+                        "on-secondary-fixed-variant": "#45474a",
+                        "secondary-fixed-dim": "#c5c6ca",
+                        "tertiary-fixed": "#e5e2e1",
+                        "inverse-surface": "#e5e2e1",
+                        "primary-fixed-dim": "#c6c6c7",
+                        "secondary-fixed": "#e2e2e6",
+                        "on-primary-fixed-variant": "#454747",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-surface-variant": "#c4c7c8",
+                        "on-secondary-container": "#b7b8bc",
+                        "inverse-primary": "#5d5f5f",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-low": "#1c1b1b",
+                        "surface-variant": "#353534",
+                        "on-primary-fixed": "#1a1c1c",
+                        "on-primary-container": "#636565",
+                        "tertiary": "#ffffff",
+                        "on-tertiary": "#313030",
+                        "primary-container": "#e2e2e2",
+                        "outline-variant": "#444748",
+                        "on-background": "#e5e2e1",
+                        "on-secondary": "#2e3034",
+                        "secondary": "#c5c6ca",
+                        "surface-bright": "#3a3939",
+                        "on-error": "#690005",
+                        "surface-dim": "#131313",
+                        "on-tertiary-container": "#656464",
+                        "on-secondary-fixed": "#1a1c1f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "max-width": "1440px",
+                        "unit": "4px",
+                        "margin-desktop": "80px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "label-caps": ["Inter"],
+                        "mono-metric": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "label-caps": ["12px", { "lineHeight": "1", "letterSpacing": "0.15em", "fontWeight": "600" }],
+                        "mono-metric": ["14px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-md": ["15px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "300" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "300" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #131313; color: #e5e2e1; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
+<!-- Top Navigation -->
+<nav class="bg-background/90 dark:bg-background/90 backdrop-blur-md fixed top-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-6 border-b border-outline-variant/30">
+<div class="flex items-center gap-8 hidden md:flex">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Collections</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Craftsmanship</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Retailers</a>
+</div>
+<div class="font-headline-md text-headline-md tracking-widest text-primary flex-1 text-center md:text-left md:flex-none">
+            HOROLOGUE
+        </div>
+<div class="flex items-center gap-6 text-primary dark:text-primary">
+<button aria-label="Search" class="hover:text-primary transition-all duration-300 opacity-70 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+<button aria-label="Shopping Bag" class="hover:text-primary transition-all duration-300 opacity-70 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button aria-label="Menu" class="md:hidden hover:text-primary transition-all duration-300 opacity-70 hover:opacity-100">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-[90px] md:pt-[104px]">
+<!-- Hero Section -->
+<section class="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center">
+<div class="absolute inset-0 z-0">
+<img alt="Close-up macro photography of a gold skeletonized mechanical watch face on a wrist, intricate gears visible." class="w-full h-full object-cover opacity-80" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXsjXHu-GItCNMbsmm-x5gKLQ_lTfeYSvT_ku6a0nMS6X9-kZ1l6eEmI1Vu97P1lKEJtR58YGMGI7S9kS1jtnoC1f9vlQqTt3u_OZTPLHxW6fZiBZtzqrbLdFzjHOVDp3h-i3WwJ5FqWQnM8nDeLeWFbk-uhKeN9zf-je7uZL-thqc5ArxR_Dz4fjlRvbjeHxw7D3ih5J2yau7_hxGbYwscuHhmymCFtFUwXJ-sbdfgmFHMzwZVfBHRGEpjHVlpvu4HBfZUYswwQ8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop w-full max-w-max-width mx-auto flex flex-col items-center">
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-8 max-w-3xl">PRECISION IN EVERY SECOND</h1>
+<a class="inline-flex items-center justify-center px-8 py-4 border border-outline text-primary font-label-caps text-label-caps tracking-widest hover:bg-primary hover:text-background transition-colors duration-300 uppercase" href="#discover">
+                    Discover Collection
+                </a>
+</div>
+</section>
+<!-- Craftsmanship Overview -->
+<section class="py-[120px] px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto" id="discover">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 md:col-start-2 flex flex-col gap-8 order-2 md:order-1">
+<h2 class="font-headline-md text-headline-md text-primary">MASTERING THE MICROCOSM</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-md">
+                        Our calibers are born from a rigorous dedication to mechanical perfection. Every gear, spring, and bridge is finished by hand, transforming raw metal into a living, beating heart.
+                    </p>
+<div class="border-t border-outline-variant/50 pt-6">
+<div class="flex justify-between items-center py-2 border-b border-outline-variant/20">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Power Reserve</span>
+<span class="font-body-md text-body-md text-primary">72 HOURS</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-outline-variant/20">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Frequency</span>
+<span class="font-body-md text-body-md text-primary">28,800 VPH</span>
+</div>
+<div class="flex justify-between items-center py-2 border-b border-outline-variant/20">
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase">Components</span>
+<span class="font-body-md text-body-md text-primary">324</span>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-label-caps text-label-caps uppercase border-b border-transparent hover:border-primary transition-all self-start mt-4 pb-1" href="#">
+                        Explore Craftsmanship <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+<div class="md:col-span-5 md:col-end-12 order-1 md:order-2 mb-12 md:mb-0">
+<img class="w-full h-auto aspect-square object-cover" data-alt="Macro photography of disassembled golden mechanical watch components, gears, and a balance spring laid out meticulously on a textured grey micro-suede cloth under cool, moody lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0UnPwnXRi3_v6fg-bk3Oh0Yw9yRRut7fTY8Yk39MqsUJyugKXB7aig7NvyVi8snRZq6fmg8hpnU8B9Q4VJ80NL5mdtgf_pB2pMvMmXmWvnD5mV96ydx1-XNwPDSTmNO0fmXPzj2CE-l1HEV9ROzDfBYObT0VqzaY4908YBIpp8CH6CI5rQMnNWtNNLDLVruMc2Yrpx5v4toqEU9plwy-WWNd_3z6TM4NIjprT5kspZ6O7nFe6cq0e8mbZwb75hhfzMby7OujtKUE"/>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="w-full h-[1px] bg-outline-variant/20 max-w-max-width mx-auto"></div>
+<!-- Featured Collection -->
+<section class="py-[120px] px-margin-mobile md:px-margin-desktop max-w-max-width mx-auto">
+<div class="flex flex-col items-center mb-16 text-center">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">THE SKELETON COLLECTION</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-lg">Transparency as a complication. Revealing the architecture of time.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-[2px] bg-outline-variant/20 p-[1px]">
+<!-- Card 1 -->
+<div class="bg-surface group relative overflow-hidden flex flex-col h-full min-h-[500px]">
+<img class="w-full h-[60%] object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="Studio shot of a luxury rose gold mechanical watch with a dark skeletonized dial and a brown alligator leather strap, isolated on a stark black background, highlighting the metallic sheen and fine craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDadbWzq9y2KKiEZSnU4hrjVtadlEYUR9-AFfcfB6iUUZnGHXDT7S7SEtIHKl2DicXqXaW5IAmYRwSM5yeX1Pa_cM_otAY4iPzPW09XtkdhUQSkjCaHv7d_hfxDCWUxKGMbkckO_PxuOqTh1zWc8IT48_-_127D3-1PlZESFjdzfK83tDSw9cb0qepljNWue2Op5QTWiZ7KpNNcFefo6ggkXlDwTMotJx-thhjW5WEwpLQrbDMt_sY3muhdQ5aH0Noh6T1VhY8GH14"/>
+<div class="p-8 flex flex-col flex-1 justify-between z-10 bg-surface">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">CALIBER X1</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Rose Gold / Anthracite Dial</p>
+</div>
+<div class="flex justify-between items-end mt-8">
+<div class="border border-outline px-3 py-1 inline-block">
+<span class="font-label-caps text-label-caps text-on-surface-variant">42MM</span>
+</div>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 uppercase hover:text-outline transition-colors" href="#">View Details</a>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface group relative overflow-hidden flex flex-col h-full min-h-[500px]">
+<img class="w-full h-[60%] object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105" data-alt="Studio shot of a sleek platinum mechanical watch with a silver skeletonized dial and a black alligator leather strap, isolated on a stark black background, emphasizing high-contrast monochrome tones and technical details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC48G5hMpNgeVt-mTppIXunXmAjOt6Q_VjirhJ-arh4iKf7Uo9IAF_UuYsDdIqQj-CUhrRLPK16NC2mVjoiL9zCgaAGX7V5yfvBNjuVLsLh_KhmdclE1J22PxWqUMskLxvksMRJw4A85h345Nyo36oJ8difhQCJItTkb7i41LiPb9vOQGlJZ8ThxGniOfh5qgc4tCQbDxupG1cm1gt1Y-p16k7Yx_ve4FACQBteuk3nkrhzJPetpdILTjTkpSoAbS6UySISVw6eKCg"/>
+<div class="p-8 flex flex-col flex-1 justify-between z-10 bg-surface">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">CALIBER X2</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Platinum / Silver Dial</p>
+</div>
+<div class="flex justify-between items-end mt-8">
+<div class="border border-outline px-3 py-1 inline-block">
+<span class="font-label-caps text-label-caps text-on-surface-variant">40MM</span>
+</div>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary pb-1 uppercase hover:text-outline transition-colors" href="#">View Details</a>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16 flex justify-center">
+<a class="inline-flex items-center justify-center px-8 py-4 border border-outline text-primary font-label-caps text-label-caps tracking-widest hover:bg-primary hover:text-background transition-colors duration-300 uppercase" href="#">
+                    View All Collections
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full py-20 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-start space-y-12 md:space-y-0 border-t border-outline-variant/20">
+<div class="flex flex-col gap-4">
+<div class="font-headline-md text-headline-md text-primary">
+                HOROLOGUE
+            </div>
+<p class="font-label-caps text-label-caps text-on-surface-variant mt-2 max-w-xs leading-loose">
+                SWISS MANUFACTURE EST. 2024
+            </p>
+</div>
+<div class="flex flex-col md:flex-row gap-12 md:gap-24">
+<div class="flex flex-col gap-4">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Newsletter</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Store Locator</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Press</a>
+</div>
+<div class="flex flex-col gap-4">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Service</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-200" href="#">Legal</a>
+</div>
+</div>
+<div class="font-label-caps text-label-caps text-on-surface dark:text-on-surface md:self-end text-right w-full md:w-auto mt-12 md:mt-0">
+            © 2024 HOROLOGUE MANUFACTURE. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+</body></html>
